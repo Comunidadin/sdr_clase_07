@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Detailed Lead View - Juan Pérez</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed": "#2a1700",
+                      "on-primary": "#ffffff",
+                      "outline-variant": "#c4c5d5",
+                      "surface-container": "#e7eefe",
+                      "on-error-container": "#93000a",
+                      "tertiary": "#4c2e00",
+                      "inverse-primary": "#b8c4ff",
+                      "outline": "#757684",
+                      "surface-container-high": "#e2e8f8",
+                      "surface": "#f9f9ff",
+                      "on-tertiary-container": "#ffa929",
+                      "error": "#ba1a1a",
+                      "background": "#f9f9ff",
+                      "secondary-fixed": "#6ffbbe",
+                      "on-primary-fixed-variant": "#173bab",
+                      "inverse-on-surface": "#ebf1ff",
+                      "secondary-container": "#6cf8bb",
+                      "on-primary-fixed": "#001453",
+                      "primary-fixed-dim": "#b8c4ff",
+                      "tertiary-fixed": "#ffddb8",
+                      "on-secondary-fixed": "#002113",
+                      "on-tertiary": "#ffffff",
+                      "surface-bright": "#f9f9ff",
+                      "surface-container-low": "#f0f3ff",
+                      "surface-tint": "#3755c3",
+                      "on-surface": "#151c27",
+                      "secondary": "#006c49",
+                      "on-surface-variant": "#444653",
+                      "tertiary-container": "#6b4200",
+                      "surface-variant": "#dce2f3",
+                      "on-secondary": "#ffffff",
+                      "surface-container-highest": "#dce2f3",
+                      "on-tertiary-fixed-variant": "#653e00",
+                      "on-background": "#151c27",
+                      "on-secondary-container": "#00714d",
+                      "on-error": "#ffffff",
+                      "inverse-surface": "#2a313d",
+                      "on-primary-container": "#a8b8ff",
+                      "surface-container-lowest": "#ffffff",
+                      "primary": "#00288e",
+                      "on-secondary-fixed-variant": "#005236",
+                      "surface-dim": "#d3daea",
+                      "error-container": "#ffdad6",
+                      "primary-container": "#1e40af",
+                      "tertiary-fixed-dim": "#ffb95f",
+                      "primary-fixed": "#dde1ff",
+                      "secondary-fixed-dim": "#4edea3"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "inset-squish-sm": "4px 8px",
+                      "stack-md": "16px",
+                      "container-margin": "24px",
+                      "stack-sm": "8px",
+                      "stack-lg": "24px",
+                      "inset-squish-md": "8px 16px",
+                      "unit": "4px",
+                      "gutter": "16px"
+              },
+              "fontFamily": {
+                      "body-md": ["Inter"],
+                      "label-sm": ["Inter"],
+                      "headline-md": ["Inter"],
+                      "headline-sm": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "label-md": ["Inter"],
+                      "label-lg": ["Inter"],
+                      "body-sm": ["Inter"]
+              },
+              "fontSize": {
+                      "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "label-sm": ["11px", {"lineHeight": "14px", "fontWeight": "600"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "headline-sm": ["18px", {"lineHeight": "26px", "fontWeight": "600"}],
+                      "headline-lg": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                      "label-lg": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                      "body-sm": ["13px", {"lineHeight": "18px", "fontWeight": "400"}]
+              }
+            }
+          }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background h-screen flex flex-col overflow-hidden font-body-md">
+<!-- Header: Transactional/Sub-page intent, nav shell is suppressed -->
+<header class="flex justify-between items-center h-16 px-gutter border-b border-outline-variant bg-surface flex-shrink-0">
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-surface-container-highest transition-colors text-on-surface-variant flex items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<div class="flex items-center gap-3">
+<img class="w-10 h-10 rounded-full object-cover shadow-sm border border-outline-variant" data-alt="A professional headshot portrait of a middle-aged Hispanic man named Juan Pérez. He has short dark hair and a warm, subtle smile. He is wearing a clean, modern gray button-down shirt. The lighting is soft and even, highlighting his features clearly. The background is a blurred, bright modern office setting, conveying a sense of corporate professionalism and approachability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgMnt9DAmTJ45TsNyi7nCfSqpO_HT09E0HjEgrrTRXW856wFGyjDqkqMrqS5Dngb5y7CI4YKyKOOyA8H1SB5tvvumGhAPR-I8ad_HbC2PTfOiPStkTbaqBq3NMsiw2Xu4_ezxdlsyS8cci8ynZRubWCQZn1Wpj-NqOdKGbzZ9kVm1T6tHiZbST2nNUu1vEidFZPFhkhSK4mo9xmpEajT1F7abAa-p26D8CD55qxMH1SGFfueHllx9jwdB-1tJ7bhdoB3eqvDEkEiix"/>
+<div>
+<h1 class="font-headline-sm text-headline-sm text-on-surface">Juan Pérez</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">+52 55 1234 5678</p>
+</div>
+<span class="ml-2 px-2 py-0.5 rounded-full bg-secondary/10 text-secondary font-label-sm text-label-sm border border-secondary/20">Qualified</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="flex items-center gap-2 px-inset-squish-md py-2 border border-outline-variant rounded bg-surface hover:bg-surface-container-highest transition-colors text-on-surface font-label-md text-label-md shadow-sm">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+                Edit Lead
+            </button>
+<button class="flex items-center gap-2 px-inset-squish-md py-2 bg-primary text-on-primary rounded hover:bg-primary-container transition-colors font-label-md text-label-md shadow-sm">
+<span class="material-symbols-outlined text-[18px]">call</span>
+                Call Now
+            </button>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 flex overflow-hidden">
+<!-- Chat Interface (Left/Center) -->
+<section class="flex-1 flex flex-col bg-surface-container-low relative border-r border-outline-variant">
+<!-- Chat Header / Controls -->
+<div class="p-stack-md border-b border-outline-variant bg-surface flex justify-between items-center z-10 shadow-sm flex-shrink-0">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">smart_toy</span>
+<span class="font-label-lg text-label-lg text-on-surface">Digital SDR Active</span>
+</div>
+<label class="flex items-center cursor-pointer gap-2">
+<div class="relative">
+<input class="sr-only" type="checkbox"/>
+<div class="block bg-surface-variant w-10 h-6 rounded-full border border-outline-variant transition-colors"></div>
+<div class="dot absolute left-1 top-1 bg-outline w-4 h-4 rounded-full transition transform"></div>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">Pause Automation</span>
+</label>
+</div>
+<!-- Chat History -->
+<div class="flex-1 overflow-y-auto p-stack-lg flex flex-col gap-stack-md bg-surface-container">
+<!-- System Event -->
+<div class="flex justify-center my-2">
+<span class="px-3 py-1 bg-surface-variant text-on-surface-variant font-label-sm text-label-sm rounded-full">Lead created from Facebook Ads - Oct 24, 09:41 AM</span>
+</div>
+<!-- Digital SDR Message -->
+<div class="flex justify-start max-w-[80%]">
+<div class="bg-[#EFF6FF] border border-primary/20 text-on-surface p-inset-squish-md rounded-xl rounded-tl-none shadow-sm flex flex-col gap-1">
+<p class="font-body-md text-body-md">¡Hola Juan! Soy el asistente virtual de Evolution Real Estate. Noté tu interés en nuestras propiedades. ¿Buscas comprar o alquilar?</p>
+<div class="flex justify-end items-center gap-1 opacity-70">
+<span class="font-label-sm text-label-sm text-on-surface-variant">09:42 AM</span>
+<span class="material-symbols-outlined text-[14px] text-primary" style="font-variation-settings: 'FILL' 1;">done_all</span>
+</div>
+</div>
+</div>
+<!-- Lead Message -->
+<div class="flex justify-end max-w-[80%] self-end">
+<div class="bg-surface border border-outline-variant text-on-surface p-inset-squish-md rounded-xl rounded-tr-none shadow-sm flex flex-col gap-1">
+<p class="font-body-md text-body-md">Hola, busco comprar.</p>
+<div class="flex justify-end items-center gap-1 opacity-70">
+<span class="font-label-sm text-label-sm text-on-surface-variant">10:05 AM</span>
+</div>
+</div>
+</div>
+<!-- Digital SDR Message -->
+<div class="flex justify-start max-w-[80%]">
+<div class="bg-[#EFF6FF] border border-primary/20 text-on-surface p-inset-squish-md rounded-xl rounded-tl-none shadow-sm flex flex-col gap-1">
+<p class="font-body-md text-body-md">Excelente. Para ayudarte mejor, ¿tienes algún presupuesto estimado en mente y qué tipo de propiedad prefieres (Casa, Departamento, Terreno)?</p>
+<div class="flex justify-end items-center gap-1 opacity-70">
+<span class="font-label-sm text-label-sm text-on-surface-variant">10:05 AM</span>
+<span class="material-symbols-outlined text-[14px] text-primary" style="font-variation-settings: 'FILL' 1;">done_all</span>
+</div>
+</div>
+</div>
+<!-- Lead Message -->
+<div class="flex justify-end max-w-[80%] self-end">
+<div class="bg-surface border border-outline-variant text-on-surface p-inset-squish-md rounded-xl rounded-tr-none shadow-sm flex flex-col gap-1">
+<p class="font-body-md text-body-md">Busco un departamento en la zona norte, mi presupuesto es entre 200k y 250k dólares.</p>
+<div class="flex justify-end items-center gap-1 opacity-70">
+<span class="font-label-sm text-label-sm text-on-surface-variant">11:30 AM</span>
+</div>
+</div>
+</div>
+<!-- System Event -->
+<div class="flex justify-center my-2">
+<span class="px-3 py-1 bg-secondary/10 text-secondary border border-secondary/20 font-label-sm text-label-sm rounded-full">Lead qualified by AI - Score: 85</span>
+</div>
+<!-- Digital SDR Message -->
+<div class="flex justify-start max-w-[80%]">
+<div class="bg-[#EFF6FF] border border-primary/20 text-on-surface p-inset-squish-md rounded-xl rounded-tl-none shadow-sm flex flex-col gap-1">
+<p class="font-body-md text-body-md">Perfecto. Tenemos varias opciones excelentes en la zona norte dentro de ese rango. Un asesor experto se pondrá en contacto contigo a la brevedad para mostrarte opciones. ¿Te parece bien una llamada esta tarde?</p>
+<div class="flex justify-end items-center gap-1 opacity-70">
+<span class="font-label-sm text-label-sm text-on-surface-variant">11:31 AM</span>
+<span class="material-symbols-outlined text-[14px] text-outline" style="font-variation-settings: 'FILL' 1;">done</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Message Input (Disabled visual state to imply automation is running) -->
+<div class="p-stack-md bg-surface border-t border-outline-variant flex-shrink-0 flex gap-3 items-center">
+<div class="flex-1 relative">
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-lg py-2 pl-3 pr-10 font-body-md text-body-md text-on-surface-variant opacity-70 cursor-not-allowed focus:outline-none" disabled="" placeholder="Automation active. Pause to send manual message..." type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-2.5 text-outline-variant">lock</span>
+</div>
+<button class="p-2 bg-surface-variant text-outline rounded-full opacity-50 cursor-not-allowed" disabled="">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">send</span>
+</button>
+</div>
+</section>
+<!-- Lead Profile Sidebar (Right) -->
+<aside class="w-80 lg:w-96 bg-surface flex flex-col overflow-y-auto shrink-0 z-20 shadow-[-1px_0_3px_rgba(0,0,0,0.05)]">
+<div class="p-stack-lg border-b border-outline-variant flex flex-col items-center">
+<!-- Qualification Score -->
+<div class="relative w-24 h-24 flex items-center justify-center mb-4">
+<svg class="w-full h-full transform -rotate-90 absolute inset-0" viewbox="0 0 36 36">
+<path class="text-surface-variant stroke-current" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke-width="3"></path>
+<path class="text-secondary stroke-current" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke-dasharray="85, 100" stroke-width="3"></path>
+</svg>
+<div class="flex flex-col items-center justify-center relative z-10 bg-surface rounded-full w-20 h-20 shadow-[inset_0_1px_3px_rgba(0,0,0,0.1)] border border-outline-variant/30">
+<span class="font-headline-lg text-headline-lg text-secondary leading-none">85</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Score</span>
+</div>
+</div>
+<div class="w-full flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Assign Agent</label>
+<div class="relative">
+<select class="w-full appearance-none bg-surface border border-outline-variant rounded p-2 pr-8 font-body-md text-body-md text-on-surface focus:ring-2 focus:ring-primary focus:border-primary shadow-sm cursor-pointer">
+<option>Unassigned</option>
+<option>Maria Rodriguez (Top Performer)</option>
+<option>Carlos Silva</option>
+<option>Ana Gomez</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-2.5 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Key Data Bento Grid -->
+<div class="p-stack-lg border-b border-outline-variant">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-stack-md flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">data_info_alert</span>
+                    Extracted Data
+                </h3>
+<div class="grid grid-cols-2 gap-3">
+<div class="bg-surface-container-low p-3 rounded-lg border border-outline-variant shadow-sm flex flex-col justify-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1 flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">real_estate_agent</span> Intent</span>
+<span class="font-label-lg text-label-lg text-on-surface">Buy House</span>
+</div>
+<div class="bg-surface-container-low p-3 rounded-lg border border-outline-variant shadow-sm flex flex-col justify-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1 flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">payments</span> Budget</span>
+<span class="font-label-lg text-label-lg text-on-surface">$200k - $250k</span>
+</div>
+<div class="bg-surface-container-low p-3 rounded-lg border border-outline-variant shadow-sm flex flex-col justify-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1 flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">location_on</span> Zone</span>
+<span class="font-label-lg text-label-lg text-on-surface">North Sector</span>
+</div>
+<div class="bg-surface-container-low p-3 rounded-lg border border-outline-variant shadow-sm flex flex-col justify-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1 flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">apartment</span> Type</span>
+<span class="font-label-lg text-label-lg text-on-surface">Apartment</span>
+</div>
+<div class="col-span-2 bg-error/10 p-3 rounded-lg border border-error/20 shadow-sm flex justify-between items-center">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-error uppercase tracking-wider mb-1 flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">warning</span> Urgency</span>
+<span class="font-label-lg text-label-lg text-error">High (Ready to move)</span>
+</div>
+<span class="material-symbols-outlined text-error text-[24px]">local_fire_department</span>
+</div>
+</div>
+</div>
+<!-- Timeline -->
+<div class="p-stack-lg flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-stack-md flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">history</span>
+                    Activity Timeline
+                </h3>
+<div class="relative border-l border-outline-variant ml-3 pl-6 flex flex-col gap-6">
+<!-- Event 1 -->
+<div class="relative">
+<div class="absolute -left-[31px] bg-secondary text-on-primary w-6 h-6 rounded-full flex items-center justify-center border-2 border-surface">
+<span class="material-symbols-outlined text-[12px]">check</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Qualified by AI (Score: 85)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Today, 11:31 AM</span>
+</div>
+</div>
+<!-- Event 2 -->
+<div class="relative">
+<div class="absolute -left-[31px] bg-surface-variant text-on-surface-variant w-6 h-6 rounded-full flex items-center justify-center border-2 border-surface">
+<span class="material-symbols-outlined text-[12px]">chat</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Digital SDR interaction started</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Today, 09:42 AM</span>
+</div>
+</div>
+<!-- Event 3 -->
+<div class="relative">
+<div class="absolute -left-[31px] bg-surface-variant text-on-surface-variant w-6 h-6 rounded-full flex items-center justify-center border-2 border-surface">
+<span class="material-symbols-outlined text-[12px]">person_add</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Lead Captured (FB Ads)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Today, 09:41 AM</span>
+</div>
+</div>
+</div>
+</div>
+</aside>
+</main>
+<style>
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #c4c5d5; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #757684; 
+        }
+        
+        /* Toggle Switch specific styling */
+        input:checked ~ .block {
+            background-color: #00288e; /* primary */
+            border-color: #00288e;
+        }
+        input:checked ~ .dot {
+            transform: translateX(100%);
+            background-color: white;
+        }
+    </style>
+<script>
+        // Simple toggle interaction visually
+        const toggleInput = document.querySelector('input[type="checkbox"]');
+        const textInput = document.querySelector('input[type="text"]');
+        const sendBtn = document.querySelector('button.bg-surface-variant');
+        const sdrStatus = document.querySelector('.text-primary.material-symbols-outlined').nextElementSibling;
+        
+        toggleInput.addEventListener('change', function() {
+            if(this.checked) {
+                textInput.disabled = false;
+                textInput.classList.remove('opacity-70', 'cursor-not-allowed');
+                textInput.placeholder = "Type message manually...";
+                sendBtn.disabled = false;
+                sendBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+                sendBtn.classList.add('bg-primary', 'text-on-primary');
+                sendBtn.classList.remove('bg-surface-variant', 'text-outline');
+                sdrStatus.textContent = "Automation Paused";
+                sdrStatus.classList.replace('text-on-surface', 'text-error');
+            } else {
+                textInput.disabled = true;
+                textInput.classList.add('opacity-70', 'cursor-not-allowed');
+                textInput.placeholder = "Automation active. Pause to send manual message...";
+                sendBtn.disabled = true;
+                sendBtn.classList.add('opacity-50', 'cursor-not-allowed');
+                sendBtn.classList.remove('bg-primary', 'text-on-primary');
+                sendBtn.classList.add('bg-surface-variant', 'text-outline');
+                sdrStatus.textContent = "Digital SDR Active";
+                sdrStatus.classList.replace('text-error', 'text-on-surface');
+            }
+        });
+    </script>
+</body></html>
